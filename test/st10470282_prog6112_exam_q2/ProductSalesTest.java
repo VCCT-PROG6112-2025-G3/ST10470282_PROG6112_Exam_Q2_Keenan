@@ -1,0 +1,41 @@
+
+package st10470282_prog6112_exam_q2;
+
+import org.junit.After;
+import org.junit.AfterClass;
+import org.junit.Before;
+import org.junit.BeforeClass;
+import org.junit.Test;
+import static org.junit.Assert.*;
+
+
+public class ProductSalesTest {
+    
+    public ProductSalesTest() {
+    }
+    
+    @BeforeClass
+    public static void setUpClass() {
+    }
+    
+    @AfterClass
+    public static void tearDownClass() {
+    }
+    
+    @Before
+    public void setUp() {
+    }
+    
+    @After
+    public void tearDown() {
+    }
+
+    @Test
+    public void GetSalesOverLimit_ReturnsNumberOfSales() {
+        
+    }
+    @Test
+    public void GetSalesUnderLimit_ReturnsNumberOfSales(){
+        
+    }
+}
